@@ -1,5 +1,3 @@
-#### Technologies:
-
 - Angular (core, material, universal)
 - TypeScript
 - RXJS
