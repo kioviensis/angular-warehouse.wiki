@@ -1,5 +1,3 @@
-#### Features:
-
 - Automatic documentation
 - Hot Module Replacement (HMR)
 - Latest Angular, TypeScript, RXJS ...
